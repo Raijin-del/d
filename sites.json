@@ -1,0 +1,30 @@
+{
+  "repoName": "Kişisel Medya Depom",
+  "sites": [
+    {
+      "id": "kaynak-1",
+      "name": "FullHDFilmizlesene",
+      "version": 1,
+      "baseUrl": "https://fullhdfilmizlesene.now",
+      "searchUrlTemplate": "https://fullhdfilmizlesene.now/?s={query}",
+      "homeRules": {
+        "sectionContainer": "div.owl-box, main.content section.blok-icerik",
+        "sectionTitle": ".owl-title, .blok-baslik",
+        "itemCard": ".film",
+        "itemTitle": ".film-title",
+        "itemLink": "a.tt",
+        "itemPoster": "picture img",
+        "posterAttr": "src"
+      },
+      "detailRules": {
+        "title": ".izle-titles h1",
+        "synopsis": ".film-ozeti .ozet-ic",
+        "poster": ".detay-sol img.ic-afis",
+        "episodeItem": "",
+        "episodeTitle": "",
+        "episodeLink": "",
+        "seasonLabel": ""
+      }
+    }
+  ]
+}
