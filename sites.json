@@ -1,39 +1,194 @@
-{
-  "repoName": "Kişisel Medya Depom",
-  "sites": [
-    {
-      "id": "kaynak-1",
-      "name": "FullHDFilmizlesene",
-      "version": 2,
-      "baseUrl": "https://fullhdfilmizlesene.now",
-      "searchUrlTemplate": "https://fullhdfilmizlesene.now/arama/{query}",
-      "homeRules": {
-        "sectionContainer": "div.owl-box, main.content section.blok-icerik",
-        "sectionTitle": ".owl-title, .blok-baslik",
-        "sectionLink": "",
-        "itemCard": ".film",
-        "itemTitle": ".film-title",
-        "itemLink": "a.tt",
-        "itemPoster": "picture img",
-        "posterAttr": "src",
-        "itemYear": ".film-yil",
-        "itemRating": ".imdb",
-        "itemBadge": ".trz, .uhd",
-        "navGroupContainer": "header.hdr-ust nav li.has-submenu, aside.side section.blok-icerik:has(ul.turler, ul.yil)",
-        "navGroupTitle": "a.btn-ac, h2.blok-baslik",
-        "navGroupItem": "ul.sub-menu li a, ul.turler li a, ul.yil li a",
-        "filterContainer": ".hdr-alt .alt-menu",
-        "filterOption": "a"
-      },
-      "detailRules": {
-        "title": ".izle-titles h1",
-        "synopsis": ".film-ozeti .ozet-ic",
-        "poster": ".detay-sol img.ic-afis",
+[
+  {
+    "id": "kaynak-1",
+    "name": "Kaynak 1",
+    "baseUrl": "https://filmmakinesi.to",
+    "searchUrlTemplate": "https://filmmakinesi.to/arama/?s={query}",
+    "posterAttr": "srcset",
+    "selectors": {
+      "itemCard": ".item",
+      "itemTitle": ".item-title",
+      "itemLink": ":self",
+      "itemPoster": "img",
+      "itemYear": ".info > span:first-child",
+      "itemRating": ".rating",
+      "itemBadge": ".item-footer",
+      "sectionContainer": ".film-list",
+      "sectionTitle": ".title",
+      "navGroupContainer": ".nav",
+      "navGroupTitle": ".home",
+      "navGroupItem": "li a",
+      "filterContainer": "",
+      "filterOption": "",
+      "detail": {
+        "title": "h1",
+        "synopsis": "p",
+        "poster": "",
         "episodeItem": "",
         "episodeTitle": "",
         "episodeLink": "",
         "seasonLabel": ""
       }
     }
-  ]
-}
+  },
+  {
+    "id": "kaynak-2",
+    "name": "Kaynak 2",
+    "baseUrl": "https://www.fullhdfilmizlesene.now",
+    "searchUrlTemplate": "https://www.fullhdfilmizlesene.now/arama/{query}",
+    "posterAttr": "srcset",
+    "selectors": {
+      "itemCard": ".film",
+      "itemTitle": ".film-title",
+      "itemLink": "a",
+      "itemPoster": "img",
+      "itemYear": ".film-yil",
+      "itemRating": ".imdb",
+      "itemBadge": ".uhd",
+      "sectionContainer": ".owl-box",
+      "sectionTitle": ".owl-title",
+      "navGroupContainer": ".sub-menu",
+      "navGroupTitle": ".btn-ac",
+      "navGroupItem": "li a",
+      "filterContainer": ".filmrobot-form",
+      "filterOption": "select option",
+      "detail": {
+        "title": ".film-title",
+        "synopsis": "p",
+        "poster": "img.ic-afis",
+        "episodeItem": "",
+        "episodeTitle": "",
+        "episodeLink": "",
+        "seasonLabel": ""
+      }
+    }
+  },
+  {
+    "id": "kaynak-3",
+    "name": "Kaynak 3",
+    "baseUrl": "https://jetfilmizle.eu",
+    "searchUrlTemplate": "https://jetfilmizle.eu/arama?q={query}",
+    "posterAttr": "srcset",
+    "selectors": {
+      "itemCard": ".film-card",
+      "itemTitle": ".fc-title",
+      "itemLink": "a",
+      "itemPoster": "img",
+      "itemYear": ".fc-year",
+      "itemRating": ".fc-rating",
+      "itemBadge": ".fc-chip",
+      "sectionContainer": "section.hero-carousel-section",
+      "sectionTitle": ".section-header",
+      "navGroupContainer": ".nav-item",
+      "navGroupTitle": ".nav-link",
+      "navGroupItem": "li a",
+      "filterContainer": ".kategori-filtre-section",
+      "filterOption": "select option",
+      "detail": {
+        "title": ".film-title",
+        "synopsis": "p",
+        "poster": "img[itemprop=\"image\"]",
+        "episodeItem": "",
+        "episodeTitle": "",
+        "episodeLink": "",
+        "seasonLabel": ""
+      }
+    }
+  },
+  {
+    "id": "kaynak-4",
+    "name": "Kaynak 4",
+    "baseUrl": "https://yabancidizi.news",
+    "searchUrlTemplate": "https://yabancidizi.news/?s={query}",
+    "posterAttr": "data-src",
+    "selectors": {
+      "itemCard": ".poster, .mofy-moviesli",
+      "itemTitle": ".truncate, a",
+      "itemLink": "a",
+      "itemPoster": "img",
+      "itemYear": "",
+      "itemRating": "",
+      "itemBadge": ".poster-subject",
+      "sectionContainer": ".dark-segment",
+      "sectionTitle": ".segment-title",
+      "navGroupContainer": ".guide-menu",
+      "navGroupTitle": ".section-heading",
+      "navGroupItem": "li a",
+      "filterContainer": "",
+      "filterOption": "",
+      "detail": {
+        "title": "h1.page-title",
+        "synopsis": "p",
+        "poster": "img.series-profile-thumb",
+        "episodeItem": "a",
+        "episodeTitle": ":self",
+        "episodeLink": ":self",
+        "seasonLabel": ".item"
+      }
+    }
+  },
+  {
+    "id": "kaynak-5",
+    "name": "Kaynak 5",
+    "baseUrl": "https://www.dizibox.live",
+    "searchUrlTemplate": "https://www.dizibox.live/?s={query}",
+    "posterAttr": "src",
+    "selectors": {
+      "itemCard": ".article-series-small-grid, .comment-container",
+      "itemTitle": ".tv-title, img",
+      "itemLink": "a.figure, a.avatar-wrapper",
+      "itemPoster": "img",
+      "itemYear": "",
+      "itemRating": ".imdb",
+      "itemBadge": ".turler",
+      "sectionContainer": "section.pull-right",
+      "sectionTitle": ".title",
+      "navGroupContainer": ".alphabetical-category-list",
+      "navGroupTitle": ".logo",
+      "navGroupItem": "li a",
+      "filterContainer": ".alphabetical-category-list",
+      "filterOption": "li a",
+      "detail": {
+        "title": "h1.pull-left",
+        "synopsis": "p",
+        "poster": "img.main-cover",
+        "episodeItem": ".grid-box",
+        "episodeTitle": ".custom-checkbox",
+        "episodeLink": "a",
+        "seasonLabel": ".season-episode"
+      }
+    }
+  },
+  {
+    "id": "kaynak-6",
+    "name": "Kaynak 6",
+    "baseUrl": "https://dizilla.la",
+    "searchUrlTemplate": "https://dizilla.la/?s={query}",
+    "posterAttr": "src",
+    "selectors": {
+      "itemCard": ".pcard",
+      "itemTitle": ":self",
+      "itemLink": ":self",
+      "itemPoster": "img",
+      "itemYear": ".tnum",
+      "itemRating": ".ystar",
+      "itemBadge": "",
+      "sectionContainer": "section",
+      "sectionTitle": "h2",
+      "navGroupContainer": ".sf-col",
+      "navGroupTitle": "h3",
+      "navGroupItem": "a",
+      "filterContainer": "",
+      "filterOption": "",
+      "detail": {
+        "title": "h1",
+        "synopsis": "p",
+        "poster": ".shell img",
+        "episodeItem": "",
+        "episodeTitle": "",
+        "episodeLink": "",
+        "seasonLabel": "span"
+      }
+    }
+  }
+]
