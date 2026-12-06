@@ -4,17 +4,26 @@
     {
       "id": "kaynak-1",
       "name": "FullHDFilmizlesene",
-      "version": 1,
+      "version": 2,
       "baseUrl": "https://fullhdfilmizlesene.now",
-      "searchUrlTemplate": "https://fullhdfilmizlesene.now/?s={query}",
+      "searchUrlTemplate": "https://fullhdfilmizlesene.now/arama/{query}",
       "homeRules": {
         "sectionContainer": "div.owl-box, main.content section.blok-icerik",
         "sectionTitle": ".owl-title, .blok-baslik",
+        "sectionLink": "",
         "itemCard": ".film",
         "itemTitle": ".film-title",
         "itemLink": "a.tt",
         "itemPoster": "picture img",
-        "posterAttr": "src"
+        "posterAttr": "src",
+        "itemYear": ".film-yil",
+        "itemRating": ".imdb",
+        "itemBadge": ".trz, .uhd",
+        "navGroupContainer": "header.hdr-ust nav li.has-submenu, aside.side section.blok-icerik:has(ul.turler, ul.yil)",
+        "navGroupTitle": "a.btn-ac, h2.blok-baslik",
+        "navGroupItem": "ul.sub-menu li a, ul.turler li a, ul.yil li a",
+        "filterContainer": ".hdr-alt .alt-menu",
+        "filterOption": "a"
       },
       "detailRules": {
         "title": ".izle-titles h1",
